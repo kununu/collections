@@ -8,7 +8,9 @@ Entries before this file existed were reconstructed from the [git tags](https://
 
 ## [Unreleased]
 
-_No unreleased changes yet._
+### Changed
+
+- Bumped `kununu/code-tools` to `^6.0`
 
 ## [8.2.1] - 2026-11-11
 
